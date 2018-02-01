@@ -18,13 +18,7 @@ GITHUB : https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassi
 
 ---------------------------------------------------------------------------------------------------
  
-Created repository by team name.
 
-![](https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassignments/blob/master/DOCUMENTATION/team%20creation.png)
-
-Created source and documentaion in local repository and pushed them to remote repository.
-
-![](https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassignments/blob/master/DOCUMENTATION/source%20and%20documentaion.png)
 
 Creating android project.
 
@@ -56,3 +50,10 @@ Successfully installed the app.
 
 -------------------------------------------------------------------------------------------------------------------------
 
+Created repository by team name.
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassignments/blob/master/DOCUMENTATION/team%20creation.png)
+
+Created source and documentaion in local repository and pushed them to remote repository.
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassignments/blob/master/DOCUMENTATION/source%20and%20documentaion.png)
