@@ -74,3 +74,11 @@ Analysis graph for creation of github team account.
 Analysis graph for android app creation. Created five issues like installing the android studio, setting up the environment, creating new project, running code, installing app. These issues are solved and closed.
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassignments/blob/master/DOCUMENTATION/analysis%20graph%203.png)
+
+Class diagram for bank ATM.
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassignments/blob/master/DOCUMENTATION/bank%20atm.png)
+
+Contribution charts.
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassignments/blob/master/DOCUMENTATION/contribution%20chart.png)
