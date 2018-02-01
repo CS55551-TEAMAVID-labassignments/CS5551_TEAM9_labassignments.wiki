@@ -58,3 +58,19 @@ Created repository by team name.
 Created source and documentaion in local repository and pushed them to remote repository.
 
 ![](https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassignments/blob/master/DOCUMENTATION/source%20and%20documentaion.png)
+
+Created a board using zenhub and created milestones, created issues in milestone and closed the issues. 
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassignments/blob/master/DOCUMENTATION/board.png)
+
+Analysis for ATM class diagram milestone.
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassignments/blob/master/DOCUMENTATION/analysis%20graph%201.png)
+
+Analysis graph for creation of github team account.
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassignments/blob/master/DOCUMENTATION/analysis%20graph%202.png)
+
+Analysis graph for android app creation. Created five issues like installing the android studio, setting up the environment, creating new project, running code, installing app. These issues are solved and closed.
+
+![](https://github.com/CS55551-TEAMAVID-labassignments/CS5551_TEAM9_labassignments/blob/master/DOCUMENTATION/analysis%20graph%203.png)
